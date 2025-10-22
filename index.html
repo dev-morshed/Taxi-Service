@@ -1,0 +1,567 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÖresundsTaxi - Professional Taxi Service in Malmö | Book Now</title>
+    <meta name="description" content="Professional taxi service in Malmö. Book your ride online or download our app. Airport taxi, corporate clients, private rides. Available 24/7 with licensed drivers.">
+    <meta name="keywords" content="Taxi Malmö, Flygtaxi, Öresunds Taxi, Taxi app Malmö, Book taxi via app, Airport taxi Malmö">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff7820',
+                        secondary: '#222222'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+    <nav class="w-full px-4 lg:px-8 py-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center">
+                <img src="https://i.postimg.cc/CMZNK4C5/car-logo.png" alt="TechConnect Logo" class="h-16 w-auto"> <!-- Adjust the size here -->
+            </div>
+           
+
+
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About Us</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#driver" class="text-gray-700 hover:text-primary transition-colors">Become a Driver</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact Us</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">
+                        Book Now
+                    </button>
+                    <button class="bg-secondary text-white px-6 py-2 !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                        Download App
+                    </button>
+                    <button class="md:hidden w-8 h-8 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center" style="background-image: url('https://i.postimg.cc/FR1Cx52n/TAXI23-10.jpg'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-gradient-to-r from-white via-white/10 to-transparent"></div>
+        <div class="relative w-full px-4 lg:px-8">
+            <div class="max-w-2xl">
+                <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                    Professional Taxi Service in <span class="text-primary">Malmö</span>
+                </h1>
+                <p class="text-xl text-gray-700 mb-8 leading-relaxed">
+                    Experience reliable, safe, and comfortable transportation with ÖresundsTaxi. Available 24/7 for airport transfers, corporate clients, and private rides throughout Malmö.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-primary text-white px-8 py-4 text-lg !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">
+                        Book Your Ride Now
+                    </button>
+                    <button class="bg-secondary text-white px-8 py-4 text-lg !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                        Download Our App
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Promotion -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                        Book Taxi via App - Fast & Easy
+                    </h2>
+                    <p class="text-lg text-gray-700 mb-8">
+                        Download the ÖresundsTaxi app for the most convenient way to book your rides. Track your driver in real-time, make secure payments, and enjoy 24/7 service.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg">
+                                <i class="ri-smartphone-line text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Easy Booking</h3>
+                                <p class="text-gray-600">Book in seconds</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg">
+                                <i class="ri-map-pin-line text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Real-time Tracking</h3>
+                                <p class="text-gray-600">Track your driver</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg">
+                                <i class="ri-secure-payment-line text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Secure Payments</h3>
+                                <p class="text-gray-600">Safe transactions</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg">
+                                <i class="ri-24-hours-line text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">24/7 Service</h3>
+                                <p class="text-gray-600">Always available</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="flex items-center justify-center space-x-2 bg-black text-white px-6 py-3 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap">
+                            <i class="ri-apple-fill text-xl"></i>
+                            <span>App Store</span>
+                        </button>
+                        <button class="flex items-center justify-center space-x-2 bg-green-600 text-white px-6 py-3 !rounded-button hover:bg-green-700 transition-colors whitespace-nowrap">
+                            <i class="ri-google-play-fill text-xl"></i>
+                            <span>Google Play</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center">
+                    <img src="https://img.freepik.com/premium-photo/taxi-mobile-app-with-smart-maps-order-button-taxi-vehicles-background_176814-2057.jpg?w=740">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                    Professional taxi services tailored to your needs. From airport transfers to corporate transportation.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white border border-gray-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-lg mb-6">
+                        <i class="ri-plane-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Flygtaxi Malmö</h3>
+                    <p class="text-gray-700 mb-6">
+                        Reliable airport transfers to and from Malmö Airport and Copenhagen Airport. Professional drivers, flight monitoring, and comfortable vehicles.
+                    </p>
+                    <button class="text-primary font-semibold hover:text-blue-700 transition-colors">
+                        Learn More →
+                    </button>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-lg mb-6">
+                        <i class="ri-building-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Corporate Clients</h3>
+                    <p class="text-gray-700 mb-6">
+                        Professional transportation solutions for businesses. Account management, invoicing, and priority booking for corporate clients.
+                    </p>
+                    <button class="text-primary font-semibold hover:text-blue-700 transition-colors">
+                        Learn More →
+                    </button>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-lg mb-6">
+                        <i class="ri-car-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Private Rides</h3>
+                    <p class="text-gray-700 mb-6">
+                        Comfortable and safe transportation for personal trips. City tours, shopping, events, and daily commuting throughout Malmö.
+                    </p>
+                    <button class="text-primary font-semibold hover:text-blue-700 transition-colors">
+                        Learn More →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+   
+
+
+    <!-- Online Booking Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Book Your Ride</h2>
+                <p class="text-lg text-gray-700">
+                    Quick and easy online booking. Get instant confirmation and competitive rates.
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <form class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-900 mb-2">Pickup Location</label>
+                        <div class="relative">
+                            <div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center">
+                                <i class="ri-map-pin-line text-gray-400"></i>
+                            </div>
+                            <input type="text" class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Enter pickup address">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-900 mb-2">Destination</label>
+                        <div class="relative">
+                            <div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center">
+                                <i class="ri-flag-line text-gray-400"></i>
+                            </div>
+                            <input type="text" class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Enter destination">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-900 mb-2">Date</label>
+                        <input type="date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-900 mb-2">Time</label>
+                        <input type="time" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+                    </div>
+                    
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full bg-primary text-white py-4 text-lg font-semibold !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">
+                            Book Now
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose ÖresundsTaxi</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                    Professional taxi service you can trust. Licensed drivers, competitive rates, and reliable service.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-5 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full mx-auto mb-4">
+                        <i class="ri-shield-check-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Licensed Drivers</h3>
+                    <p class="text-gray-600 text-sm">Professional and experienced drivers</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full mx-auto mb-4">
+                        <i class="ri-money-dollar-circle-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Competitive Rates</h3>
+                    <p class="text-gray-600 text-sm">Fair and transparent pricing</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full mx-auto mb-4">
+                        <i class="ri-24-hours-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">24/7 Availability</h3>
+                    <p class="text-gray-600 text-sm">Round the clock service</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full mx-auto mb-4">
+                        <i class="ri-car-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Modern Fleet</h3>
+                    <p class="text-gray-600 text-sm">Clean and comfortable vehicles</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full mx-auto mb-4">
+                        <i class="ri-time-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Reliable Service</h3>
+                    <p class="text-gray-600 text-sm">On-time and dependable</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Become a Driver CTA -->
+    <section id="driver" class="py-20 bg-primary">
+        <div class="max-w-4xl mx-auto px-4 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Become a Driver</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                Join our team of professional drivers. Flexible schedule, competitive earnings, and comprehensive support. Start your journey with ÖresundsTaxi today.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-primary px-8 py-4 text-lg font-semibold !rounded-button hover:bg-gray-100 transition-colors whitespace-nowrap">
+                    Apply Now
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 text-lg font-semibold !rounded-button hover:bg-white hover:text-primary transition-colors whitespace-nowrap">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Contact Us</h2>
+                    <p class="text-lg text-gray-700 mb-8">
+                        Get in touch with us for any questions or special requests. Our customer service team is available 24/7.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg">
+                                <i class="ri-phone-line text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Phone</h3>
+                                <p class="text-gray-600">+46 40 123 4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg">
+                                <i class="ri-mail-line text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Email</h3>
+                                <p class="text-gray-600">info@oresundstaxi.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg">
+                                <i class="ri-map-pin-line text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Address</h3>
+                                <p class="text-gray-600">Malmö Central Station<br>211 20 Malmö, Sweden</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Your name">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="your@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Phone</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="+46 40 123 4567">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Your message"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary text-white py-3 font-semibold !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://i.postimg.cc/RVZvfNFN/car-logo.jpg" alt="TechConnect Logo" class="h-16 w-auto"> 
+
+
+                    <p class="text-gray-400 mb-6">
+                        Professional taxi service in Malmö. Reliable, safe, and comfortable transportation available 24/7.
+                    </p>
+                    <div class="flex space-x-4">
+                        <button class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-gray-700 transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </button>
+                        <button class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-gray-700 transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </button>
+                        <button class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-gray-700 transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#driver" class="hover:text-white transition-colors">Become a Driver</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Download App</h4>
+                    <p class="text-gray-400 mb-4">Get our mobile app for easy booking</p>
+                    <div class="space-y-3">
+                        <button class="flex items-center space-x-2 bg-black text-white px-4 py-2 !rounded-button hover:bg-gray-800 transition-colors w-full whitespace-nowrap">
+                            <i class="ri-apple-fill"></i>
+                            <span class="text-sm">App Store</span>
+                        </button>
+                        <button class="flex items-center space-x-2 bg-green-600 text-white px-4 py-2 !rounded-button hover:bg-green-700 transition-colors w-full whitespace-nowrap">
+                            <i class="ri-google-play-fill"></i>
+                            <span class="text-sm">Google Play</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 ÖresundsTaxi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="navigation-toggle">
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('.md\\:hidden button');
+            const mobileMenu = document.querySelector('.hidden.md\\:flex');
+            
+            if (menuButton && mobileMenu) {
+                menuButton.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+
+    <script id="smooth-scrolling">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    
+                    if (targetSection) {
+                        targetSection.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="form-validation">
+        document.addEventListener('DOMContentLoaded', function() {
+            const forms = document.querySelectorAll('form');
+            
+            forms.forEach(form => {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const inputs = form.querySelectorAll('input[required], textarea[required]');
+                    let isValid = true;
+                    
+                    inputs.forEach(input => {
+                        if (!input.value.trim()) {
+                            isValid = false;
+                            input.classList.add('border-red-500');
+                        } else {
+                            input.classList.remove('border-red-500');
+                        }
+                    });
+                    
+                    if (isValid) {
+                        alert('Form submitted successfully!');
+                    } else {
+                        alert('Please fill in all required fields.');
+                    }
+                });
+            });
+        });
+    </script>
+
+
+
+
+</body>
+</html>
